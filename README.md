@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://aaradhyadt.github.io"><img src="assets/logos.svg#adt" width="160" height="160" alt="ADT logo, links to my portfolio"></a>
+</p>
+
 # Aaradhya Dev Tamrakar
 
 I build model-evaluation pipelines, embedded ML and AI workflow tools. Final-year Electronics, Communication and Information Engineering student at Kathmandu Engineering College (IOE, Tribhuvan University), expected May 2027.

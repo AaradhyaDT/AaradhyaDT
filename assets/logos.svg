@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 100" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 100" fill="none">
   <!-- All profile logos in one file so they share one animation clock. Use as logos.svg#spark etc.
        Shared 4.8s cycle: build to 80%, clear by 100%, nothing ever holds still. -->
   <style>
@@ -169,6 +169,24 @@
       92% { transform: rotate(-4deg); }
       100% { transform: rotate(0deg); }
     }
+    /* adt: seven pen strokes, each uncovered along its own centre line */
+    .adt-ink path { stroke-dasharray: 1 1; }
+    .adt-mark { animation: adt-clear 4.8s linear infinite; }
+    @keyframes adt-clear { 0%, 80% { opacity: 1; } 100% { opacity: 0; } }
+    #adt-a1 path { animation: adt-a1 4.8s linear infinite; }
+    @keyframes adt-a1 { 0% { stroke-dashoffset: 1; } 18%, 100% { stroke-dashoffset: 0; } }
+    #adt-a2 path { animation: adt-a2 4.8s linear infinite; }
+    @keyframes adt-a2 { 0%, 10% { stroke-dashoffset: 1; } 30%, 100% { stroke-dashoffset: 0; } }
+    #adt-d1 path { animation: adt-d1 4.8s linear infinite; }
+    @keyframes adt-d1 { 0%, 24% { stroke-dashoffset: 1; } 42%, 100% { stroke-dashoffset: 0; } }
+    #adt-d2 path { animation: adt-d2 4.8s linear infinite; }
+    @keyframes adt-d2 { 0%, 34% { stroke-dashoffset: 1; } 54%, 100% { stroke-dashoffset: 0; } }
+    #adt-t1 path { animation: adt-t1 4.8s linear infinite; }
+    @keyframes adt-t1 { 0%, 46% { stroke-dashoffset: 1; } 60%, 100% { stroke-dashoffset: 0; } }
+    #adt-t2 path { animation: adt-t2 4.8s linear infinite; }
+    @keyframes adt-t2 { 0%, 54% { stroke-dashoffset: 1; } 66%, 100% { stroke-dashoffset: 0; } }
+    #adt-s path { animation: adt-s 4.8s linear infinite; }
+    @keyframes adt-s { 0%, 56% { stroke-dashoffset: 1; } 80%, 100% { stroke-dashoffset: 0; } }
     /* progress line: fills with the cycle, then clears */
     .lap { stroke-dasharray: 1 1; stroke-dashoffset: 1; animation: lap 4.8s linear infinite; }
     @keyframes lap {
@@ -178,6 +196,7 @@
     }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; }
+      .lap { visibility: hidden; }
     }
   </style>
   <view id="biasaperture" viewBox="0 0 100 100"/>
@@ -185,6 +204,7 @@
   <view id="wingovernor" viewBox="200 0 100 100"/>
   <view id="super-nlm" viewBox="300 0 100 100"/>
   <view id="balancing-robot" viewBox="400 0 100 100"/>
+  <view id="adt" viewBox="500 0 100 100"/>
   <rect x="1.5" y="1.5" width="97" height="97" rx="22" fill="#0f172a" stroke="#334155" stroke-width="3"/>
   <rect class="lap" pathLength="1" x="1.5" y="1.5" width="97" height="97" rx="22" stroke="#38bdf8" stroke-width="3"/>
   <svg x="0" y="0" width="100" height="100" viewBox="0 0 100 100" fill="none">
@@ -256,6 +276,28 @@
       <path d="M50 61V83M39 72H61" stroke="#34d399" stroke-width="3"/>
       <circle cx="50" cy="72" r="3.5" fill="#e2e8f0"/>
     </g>
+  </g>
+  </svg>
+  <rect x="501.5" y="1.5" width="97" height="97" rx="22" fill="#0f0e0c" stroke="#2e2a25" stroke-width="3"/>
+  <rect class="lap" pathLength="1" x="501.5" y="1.5" width="97" height="97" rx="22" stroke="#d4a85a" stroke-width="3"/>
+  <svg x="509" y="9" width="82" height="82" viewBox="172 -34 699 699" fill="none">
+  <defs>
+    <mask id="adt-a1" class="adt-ink" maskUnits="userSpaceOnUse" x="140" y="110" width="760" height="410"><path pathLength="1" d="M455 165C405 205 370 275 330 330C290 385 250 425 178 414" stroke="#fff" stroke-width="74"/></mask>
+    <mask id="adt-a2" class="adt-ink" maskUnits="userSpaceOnUse" x="140" y="110" width="760" height="410"><path pathLength="1" d="M502 147C450 172 432 200 431 235L420 372V425" stroke="#fff" stroke-width="90"/></mask>
+    <mask id="adt-d1" class="adt-ink" maskUnits="userSpaceOnUse" x="140" y="110" width="760" height="410"><path pathLength="1" d="M475 248C500 234 522 230 520 256L505 385C503 425 480 440 424 483" stroke="#fff" stroke-width="74"/></mask>
+    <mask id="adt-d2" class="adt-ink" maskUnits="userSpaceOnUse" x="140" y="110" width="760" height="410"><path pathLength="1" d="M520 230C590 226 637 258 637 312C637 375 580 432 500 435C470 440 450 458 424 483" stroke="#fff" stroke-width="74"/></mask>
+    <mask id="adt-t1" class="adt-ink" maskUnits="userSpaceOnUse" x="140" y="110" width="760" height="410"><path pathLength="1" d="M626 237C650 214 690 215 730 222C800 233 850 208 871 165" stroke="#fff" stroke-width="74"/></mask>
+    <mask id="adt-t2" class="adt-ink" maskUnits="userSpaceOnUse" x="140" y="110" width="760" height="410"><path pathLength="1" d="M712 226C704 260 700 320 694 385C692 415 680 428 655 432" stroke="#fff" stroke-width="74"/></mask>
+    <mask id="adt-s" class="adt-ink" maskUnits="userSpaceOnUse" x="140" y="110" width="760" height="410"><path pathLength="1" d="M172 388C185 335 240 290 314 290C410 290 500 354 583 402C625 426 662 435 700 435C745 434 785 413 805 376" stroke="#fff" stroke-width="74"/></mask>
+  </defs>
+  <g class="adt-mark" fill="#d4a85a">
+    <path mask="url(#adt-a1)" d="M450 170C428 187 412 206 400 224L332 326C294 380 258 417 215 418C200 418 188 415 178 411C190 421 204 425 221 424C266 421 304 384 343 325L408 219C416 208 421 204 426 203Z"/>
+    <path mask="url(#adt-a2)" d="M502 147C484 150 468 157 453 167C446 172 440 178 434 186L425 203C420 212 418 222 417 236L409 332C408 362 407 378 404 390C400 401 392 407 381 413L414 401C430 395 446 392 459 388C446 389 439 386 438 372L443 293L446 226C448 198 466 165 502 147Z"/>
+    <path mask="url(#adt-d1)" d="M475 248C492 233 512 226 537 225L537 236C536 262 532 284 530 305L520 390C519 408 516 418 508 426L498 443C468 448 446 462 424 483C438 462 456 448 472 437C481 430 486 420 487 408L501 281L505 256C505 243 492 240 475 248Z"/>
+    <path mask="url(#adt-d2)" d="M537 225C600 225 655 256 655 315C655 384 590 440 498 443C468 448 446 462 424 483C440 462 462 440 508 424C516 429 526 430 536 428C584 418 619 358 619 302C619 262 590 230 530 234Z"/>
+    <path mask="url(#adt-t1)" d="M626 237C640 217 660 209 690 209C722 209 752 217 782 217C824 216 852 196 871 165C860 200 832 232 772 233C738 234 700 224 668 225C650 225 638 229 626 237Z"/>
+    <path mask="url(#adt-t2)" d="M723 229C719 255 716 280 714 305L707 388C705 412 694 426 672 434L652 430C668 428 676 420 678 402L690 258C691 252 689 250 686 249C694 242 701 236 707 229Z"/>
+    <path mask="url(#adt-s)" stroke="#0f0e0c" stroke-width="8" paint-order="stroke" d="M172 388C180 336 244 282 322 282C416 282 494 350 586 400C632 425 668 432 704 431C744 429 782 412 805 376C784 418 744 440 696 439C654 438 618 427 580 406C490 359 398 298 306 297C240 297 194 332 172 388Z"/>
   </g>
   </svg>
 </svg>
