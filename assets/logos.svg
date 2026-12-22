@@ -187,16 +187,8 @@
     @keyframes adt-t2 { 0%, 54% { stroke-dashoffset: 1; } 66%, 100% { stroke-dashoffset: 0; } }
     #adt-s path { animation: adt-s 4.8s linear infinite; }
     @keyframes adt-s { 0%, 56% { stroke-dashoffset: 1; } 80%, 100% { stroke-dashoffset: 0; } }
-    /* progress line: fills with the cycle, then clears */
-    .lap { stroke-dasharray: 1 1; stroke-dashoffset: 1; animation: lap 4.8s linear infinite; }
-    @keyframes lap {
-      0% { stroke-dashoffset: 1; }
-      80% { stroke-dashoffset: 0; }
-      100% { stroke-dashoffset: -1; }
-    }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; }
-      .lap { visibility: hidden; }
     }
   </style>
   <view id="biasaperture" viewBox="0 0 100 100"/>
@@ -206,7 +198,6 @@
   <view id="balancing-robot" viewBox="400 0 100 100"/>
   <view id="adt" viewBox="500 0 100 100"/>
   <rect x="1.5" y="1.5" width="97" height="97" rx="22" fill="#0f172a" stroke="#334155" stroke-width="3"/>
-  <rect class="lap" pathLength="1" x="1.5" y="1.5" width="97" height="97" rx="22" stroke="#38bdf8" stroke-width="3"/>
   <svg x="0" y="0" width="100" height="100" viewBox="0 0 100 100" fill="none">
   <g class="brand-iris-stage">
     <clipPath id="brand-iris-clip">
@@ -226,9 +217,9 @@
   </g>
   </svg>
   <rect x="101.5" y="1.5" width="97" height="97" rx="22" fill="#0f172a" stroke="#334155" stroke-width="3"/>
-  <rect class="lap" pathLength="1" x="101.5" y="1.5" width="97" height="97" rx="22" stroke="#38bdf8" stroke-width="3"/>
   <svg x="115" y="15" width="70" height="70" viewBox="0 0 100 100" fill="none">
   <linearGradient id="gates" x2="1" y2="1"><stop offset="0.04" stop-color="#cbd5e1"/><stop offset="0.37" stop-color="#a3b3cb"/><stop offset="0.81" stop-color="#7f96b8"/></linearGradient>
+  <g opacity=".18" stroke="#cbd5e1"><path d="M4.8 17.8A67 67 0 0 1 75.3 64.9M4.8 3.8A81 81 0 0 1 88.7 60.8M77.4 74.0A67 67 0 0 1 77.4 95.0M91.3 71.8A81 81 0 0 1 91.3 97.2" stroke-width="6"/><path d="M11.2 59.5L11.2 45.5M23.8 62.8L30.7 50.7M32.9 72.0L45.0 65.0M36.2 84.5L50.2 84.5" stroke-width="10" stroke-linecap="round"/><circle cx="11.2" cy="32.5" r="3.25" stroke-width="6.5"/><circle cx="37.2" cy="39.5" r="3.25" stroke-width="6.5"/><circle cx="56.3" cy="58.5" r="3.25" stroke-width="6.5"/><circle cx="63.2" cy="84.5" r="3.25" stroke-width="6.5"/></g>
   <g class="arc" stroke="url(#gates)"><path pathLength="1" d="M4.8 17.8A67 67 0 0 1 75.3 64.9" stroke-width="6"/><path pathLength="1" d="M4.8 3.8A81 81 0 0 1 88.7 60.8" stroke-width="6"/></g>
   <g class="pose-1" stroke="#cbd5e1"><path d="M11.2 59.5L11.2 45.5" stroke-width="10" stroke-linecap="round"/><circle cx="11.2" cy="32.5" r="3.25" stroke-width="6.5"/></g>
   <g class="pose-2" stroke="#a3b3cb"><path d="M23.8 62.8L30.7 50.7" stroke-width="10" stroke-linecap="round"/><circle cx="37.2" cy="39.5" r="3.25" stroke-width="6.5"/></g>
@@ -238,7 +229,6 @@
   <g class="lit-2" stroke="#f05252"><path d="M91.3 71.8A81 81 0 0 1 91.3 97.2" stroke-width="6"/></g>
   </svg>
   <rect x="201.5" y="1.5" width="97" height="97" rx="22" fill="#0f172a" stroke="#334155" stroke-width="3"/>
-  <rect class="lap" pathLength="1" x="201.5" y="1.5" width="97" height="97" rx="22" stroke="#E58F70" stroke-width="3"/>
   <svg x="200" y="0" width="100" height="100" viewBox="4 12 248 248" fill="none">
   <path d="M181.7 82.3 A76 76 0 1 0 204 136" fill="none" stroke="#E58F70" stroke-width="22" stroke-linecap="round"/>
   <line class="needle" x1="204" y1="136" x2="142" y2="136" stroke="#E8E6DC" stroke-width="10" stroke-linecap="round"/>
@@ -246,7 +236,6 @@
   <circle class="hub-core" cx="128" cy="136" r="5" fill="#E58F70"/>
   </svg>
   <rect x="301.5" y="1.5" width="97" height="97" rx="22" fill="#0f172a" stroke="#334155" stroke-width="3"/>
-  <rect class="lap" pathLength="1" x="301.5" y="1.5" width="97" height="97" rx="22" stroke="#8ab4f8" stroke-width="3"/>
   <svg x="319" y="19" width="62" height="62" viewBox="0 0 64 64" fill="none">
   <defs>
     <linearGradient id="nlm-g" gradientUnits="userSpaceOnUse" x1="14" y1="20" x2="50" y2="44">
@@ -262,7 +251,6 @@
   <g opacity=".18" stroke="#4c8df6" stroke-width="5.6" stroke-linecap="round"><path d="M52 4H27A14 14 0 0 0 27 32H37A14 14 0 0 1 37 60H12"/><path d="M52 12H27A10 10 0 0 0 27 32H37A10 10 0 0 1 37 52H12"/><path d="M52 20H27A6 6 0 0 0 27 32H37A6 6 0 0 1 37 44H12"/></g>
   </svg>
   <rect x="401.5" y="1.5" width="97" height="97" rx="22" fill="#0f172a" stroke="#334155" stroke-width="3"/>
-  <rect class="lap" pathLength="1" x="401.5" y="1.5" width="97" height="97" rx="22" stroke="#34d399" stroke-width="3"/>
   <svg x="400" y="0" width="100" height="100" viewBox="0 0 100 100" fill="none">
   <path d="M18 87.5H82" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
   <g class="roll">
@@ -279,7 +267,6 @@
   </g>
   </svg>
   <rect x="501.5" y="1.5" width="97" height="97" rx="22" fill="#0f0e0c" stroke="#2e2a25" stroke-width="3"/>
-  <rect class="lap" pathLength="1" x="501.5" y="1.5" width="97" height="97" rx="22" stroke="#d4a85a" stroke-width="3"/>
   <svg x="509" y="9" width="82" height="82" viewBox="172 -34 699 699" fill="none">
   <defs>
     <mask id="adt-a1" class="adt-ink" maskUnits="userSpaceOnUse" x="140" y="110" width="760" height="410"><path pathLength="1" d="M455 165C405 205 370 275 330 330C290 385 250 425 178 414" stroke="#fff" stroke-width="74"/></mask>
@@ -290,6 +277,7 @@
     <mask id="adt-t2" class="adt-ink" maskUnits="userSpaceOnUse" x="140" y="110" width="760" height="410"><path pathLength="1" d="M712 226C704 260 700 320 694 385C692 415 680 428 655 432" stroke="#fff" stroke-width="74"/></mask>
     <mask id="adt-s" class="adt-ink" maskUnits="userSpaceOnUse" x="140" y="110" width="760" height="410"><path pathLength="1" d="M172 388C185 335 240 290 314 290C410 290 500 354 583 402C625 426 662 435 700 435C745 434 785 413 805 376" stroke="#fff" stroke-width="74"/></mask>
   </defs>
+  <g opacity=".18"><path fill="#d4a85a" d="M450 170C428 187 412 206 400 224L332 326C294 380 258 417 215 418C200 418 188 415 178 411C190 421 204 425 221 424C266 421 304 384 343 325L408 219C416 208 421 204 426 203ZM502 147C484 150 468 157 453 167C446 172 440 178 434 186L425 203C420 212 418 222 417 236L409 332C408 362 407 378 404 390C400 401 392 407 381 413L414 401C430 395 446 392 459 388C446 389 439 386 438 372L443 293L446 226C448 198 466 165 502 147ZM475 248C492 233 512 226 537 225L537 236C536 262 532 284 530 305L520 390C519 408 516 418 508 426L498 443C468 448 446 462 424 483C438 462 456 448 472 437C481 430 486 420 487 408L501 281L505 256C505 243 492 240 475 248ZM537 225C600 225 655 256 655 315C655 384 590 440 498 443C468 448 446 462 424 483C440 462 462 440 508 424C516 429 526 430 536 428C584 418 619 358 619 302C619 262 590 230 530 234ZM626 237C640 217 660 209 690 209C722 209 752 217 782 217C824 216 852 196 871 165C860 200 832 232 772 233C738 234 700 224 668 225C650 225 638 229 626 237ZM723 229C719 255 716 280 714 305L707 388C705 412 694 426 672 434L652 430C668 428 676 420 678 402L690 258C691 252 689 250 686 249C694 242 701 236 707 229ZM172 388C180 336 244 282 322 282C416 282 494 350 586 400C632 425 668 432 704 431C744 429 782 412 805 376C784 418 744 440 696 439C654 438 618 427 580 406C490 359 398 298 306 297C240 297 194 332 172 388Z"/></g>
   <g class="adt-mark" fill="#d4a85a">
     <path mask="url(#adt-a1)" d="M450 170C428 187 412 206 400 224L332 326C294 380 258 417 215 418C200 418 188 415 178 411C190 421 204 425 221 424C266 421 304 384 343 325L408 219C416 208 421 204 426 203Z"/>
     <path mask="url(#adt-a2)" d="M502 147C484 150 468 157 453 167C446 172 440 178 434 186L425 203C420 212 418 222 417 236L409 332C408 362 407 378 404 390C400 401 392 407 381 413L414 401C430 395 446 392 459 388C446 389 439 386 438 372L443 293L446 226C448 198 466 165 502 147Z"/>
