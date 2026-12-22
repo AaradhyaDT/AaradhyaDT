@@ -10,11 +10,11 @@ I build model-evaluation pipelines, embedded ML and AI workflow tools. Final-yea
 
 | Project | What it does | Result and status |
 | :--- | :--- | :--- |
-| **[BiasAperture](https://github.com/AaradhyaDT/BiasAperture)** | Audits facial-analysis models for demographic bias and writes HTML and PDF reports. Fuse AI capstone with Tisha Manandhar. | Compared 5 models on 10,954 FairFace images. None met both the selection-parity and error-parity thresholds. |
-| **[SPARK](https://github.com/AaradhyaDT/SPARK)** | Wrist-worn fall detection on ESP32-S3. I lead a team of four and own the ML and gateway work. | 18.5 KB INT8 CNN, 0.9185 AUC-ROC offline on SisFall with subjects kept separate. Hardware testing is still to come. |
-| **[WinGovernor](https://github.com/Aaradhya-Dev-Tamrakar/system-optimizer)** | Windows tray app that frees standby memory and throttles background CPU use. C#, .NET 10, WPF. | Released, with a [one-line installer and direct downloads](https://aaradhyadt.github.io/WinGovernor/). |
-| **[super-nlm](https://github.com/Aaradhya-Dev-Tamrakar/super-nlm)** | Dashboard and MCP server for searching and querying NotebookLM across several Google accounts. | In active development. |
-| **[Gesture-controlled balancing robot](https://github.com/AaradhyaDT/Gesture-Controlled-Self-Balancing-Robot)** | Two-wheeled robot steered by hand gestures through MediaPipe, with PID balance control on Arduino. | V7 is stable, with automated tests and a MATLAB simulation. |
+| **[<img src="assets/logos/biasaperture.svg" width="56" height="56" alt=""><br>BiasAperture](https://github.com/AaradhyaDT/BiasAperture)** | Audits facial-analysis models for demographic bias and writes HTML and PDF reports. Fuse AI capstone with Tisha Manandhar. | Compared 5 models on 10,954 FairFace images. None met both the selection-parity and error-parity thresholds. |
+| **[<img src="assets/logos/spark.svg" width="56" height="56" alt=""><br>SPARK](https://github.com/AaradhyaDT/SPARK)** | Wrist-worn fall detection on ESP32-S3. I lead a team of four and own the ML and gateway work. | 18.5 KB INT8 CNN, 0.9185 AUC-ROC offline on SisFall with subjects kept separate. Hardware testing is still to come. |
+| **[<img src="assets/logos/wingovernor.svg" width="56" height="56" alt=""><br>WinGovernor](https://github.com/Aaradhya-Dev-Tamrakar/system-optimizer)** | Windows tray app that frees standby memory and throttles background CPU use. C#, .NET 10, WPF. | Released, with a [one-line installer and direct downloads](https://aaradhyadt.github.io/WinGovernor/). |
+| **[<img src="assets/logos/super-nlm.svg" width="56" height="56" alt=""><br>super-nlm](https://github.com/Aaradhya-Dev-Tamrakar/super-nlm)** | Dashboard and MCP server for searching and querying NotebookLM across several Google accounts. | In active development. |
+| **[<img src="assets/logos/balancing-robot.svg" width="56" height="56" alt=""><br>Gesture-controlled balancing robot](https://github.com/AaradhyaDT/Gesture-Controlled-Self-Balancing-Robot)** | Two-wheeled robot steered by hand gestures through MediaPipe, with PID balance control on Arduino. | V7 is stable, with automated tests and a MATLAB simulation. |
 
 I also build private tools for coordinating AI agents and keeping their configuration in sync across IDEs.
 
