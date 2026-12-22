@@ -18,7 +18,7 @@ I build model-evaluation pipelines, embedded ML and AI workflow tools. Final-yea
 
 I also build private tools for coordinating AI agents and keeping their configuration in sync across IDEs.
 
-**Fellowship coursework:** [agent evaluation with MLflow, Evidently and Airflow](https://github.com/AaradhyaDT/fuseAiF_wk17_agentic_mlops) · [RAG assistant with a verified agent loop](https://github.com/AaradhyaDT/fuseAiF_wk16_agentic_assistant)
+**Fellowship coursework:** [LLM input and output guardrails](https://github.com/AaradhyaDT/fuseAiF_wk18_trustworthy_ai_guardrails) · [agent evaluation with MLflow, Evidently and Airflow](https://github.com/AaradhyaDT/fuseAiF_wk17_agentic_mlops) · [RAG assistant with a verified agent loop](https://github.com/AaradhyaDT/fuseAiF_wk16_agentic_assistant)
 
 ## How I work
 
