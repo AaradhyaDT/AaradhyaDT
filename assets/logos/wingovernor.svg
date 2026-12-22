@@ -2,22 +2,23 @@
   <title id="t">WinGovernor</title>
   <desc id="d">A governor dial whose needle sweeps smoothly along the terracotta arc.</desc>
   <style>
+    /* Shared beat for all profile logos: 4.8s, move 6-42%, hold to 80%, reset by 96% */
     .needle {
       transform-origin: 128px 136px;
-      animation: wg-sweep 4.5s cubic-bezier(0.2, 0.75, 0.25, 1) infinite;
+      animation: wg-sweep 4.8s cubic-bezier(0.2, 0.75, 0.25, 1) infinite;
     }
     .hub-core {
       transform-origin: 128px 136px;
-      animation: wg-pulse 4.5s ease-in-out infinite;
+      animation: wg-pulse 4.8s ease-in-out infinite;
     }
     @keyframes wg-sweep {
-      0%, 10% { transform: rotate(0deg); }
-      38%, 55% { transform: rotate(315deg); }
-      82%, 100% { transform: rotate(0deg); }
+      0%, 6% { transform: rotate(0deg); }
+      42%, 80% { transform: rotate(315deg); }
+      96%, 100% { transform: rotate(0deg); }
     }
     @keyframes wg-pulse {
-      0%, 100% { transform: scale(1); opacity: 0.75; }
-      45% { transform: scale(1.25); opacity: 1; }
+      0%, 6%, 96%, 100% { transform: scale(1); opacity: 0.75; }
+      42%, 80% { transform: scale(1.25); opacity: 1; }
     }
     @media (prefers-reduced-motion: reduce) {
       .needle, .hub-core { animation: none; }

@@ -1,16 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Super-NLM">
   <!-- Copy of super-nlm frontend/logo-animated.svg, looped for the profile -->
   <style>
+    /* Shared beat for all profile logos: 4.8s, move 6-42%, hold to 80%, reset by 96% */
     @media (prefers-reduced-motion: no-preference) {
-      path { animation: draw 8s cubic-bezier(.4, 0, .2, 1) infinite backwards; }
-      path:nth-child(2) { animation-delay: .15s; }
-      path:nth-child(3) { animation-delay: .3s; }
+      path { animation: draw-1 4.8s cubic-bezier(.4, 0, .2, 1) infinite; }
+      path:nth-child(2) { animation-name: draw-2; }
+      path:nth-child(3) { animation-name: draw-3; }
     }
     /* 1.04, not 1: keeps the round cap from showing as a dot before the strand starts */
-    @keyframes draw {
-      0% { stroke-dasharray: 1 2; stroke-dashoffset: 1.04; opacity: 1; }
-      16%, 93% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 1; }
-      100% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 0; }
+    @keyframes draw-1 {
+      0%, 6% { stroke-dasharray: 1 2; stroke-dashoffset: 1.04; opacity: 1; }
+      36%, 80% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 1; }
+      96%, 100% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 0; }
+    }
+    @keyframes draw-2 {
+      0%, 9% { stroke-dasharray: 1 2; stroke-dashoffset: 1.04; opacity: 1; }
+      39%, 80% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 1; }
+      96%, 100% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 0; }
+    }
+    @keyframes draw-3 {
+      0%, 12% { stroke-dasharray: 1 2; stroke-dashoffset: 1.04; opacity: 1; }
+      42%, 80% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 1; }
+      96%, 100% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 0; }
     }
   </style>
   <defs>
