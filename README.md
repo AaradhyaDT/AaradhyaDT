@@ -20,9 +20,10 @@ I build model-evaluation pipelines, embedded ML and AI workflow tools. Final-yea
 | **[<img src="assets/logos.svg#super-nlm" width="56" height="56" alt=""><br>super-nlm](https://github.com/Aaradhya-Dev-Tamrakar/super-nlm)** | Dashboard and MCP server for searching and querying NotebookLM across several Google accounts. | In active development. |
 | **[<img src="assets/logos.svg#balancing-robot" width="56" height="56" alt=""><br>Gesture-controlled balancing robot](https://github.com/AaradhyaDT/Gesture-Controlled-Self-Balancing-Robot)** | Two-wheeled robot steered by hand gestures through MediaPipe, with PID balance control on Arduino. | V7 is stable, with automated tests and a MATLAB simulation. |
 
-<img src="assets/robot-demo.gif" width="440" alt="Hardware demo: a raised hand signals to a laptop camera while the two-wheeled robot drives across a classroom floor and turns">
-
-The balancing robot following hand gestures. [Full video](https://aaradhyadt.github.io/assets/videos/GCSBR_working_demo.mp4)
+<p align="center">
+  <img src="assets/robot-demo.gif" width="440" alt="Hardware demo: a raised hand signals to a laptop camera while the two-wheeled robot drives across a classroom floor and turns"><br>
+  The balancing robot following hand gestures. <a href="https://aaradhyadt.github.io/assets/videos/GCSBR_working_demo.mp4">Full video</a>
+</p>
 
 I also build private tools, including **Fleet-Orchestrator**, which runs coding tasks across several AI models in separate workspaces so I can review each result before it's applied.
 
