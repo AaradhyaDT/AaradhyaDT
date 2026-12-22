@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 100" fill="none">
   <!-- All profile logos in one file so they share one animation clock. Use as logos.svg#spark etc.
-       Shared beat: 4.8s, move 6-42%, hold to 80%, reset by 96%. -->
+       Shared 4.8s cycle: build to 80%, clear by 100%, nothing ever holds still. -->
   <style>
     /* biasaperture */
         .brand-iris-stage {
@@ -23,19 +23,22 @@
       animation: ba-pupil-dilate 4.8s cubic-bezier(0.2, 0.75, 0.25, 1) infinite;
     }
     @keyframes ba-blade-open {
-      0%, 6% { transform: rotate(0deg); }
-      42%, 80% { transform: rotate(14deg); }
-      96%, 100% { transform: rotate(0deg); }
+      0% { transform: rotate(0deg); animation-timing-function: cubic-bezier(.3, .5, .6, .9); }
+      42% { transform: rotate(11deg); animation-timing-function: linear; }
+      80% { transform: rotate(16deg); animation-timing-function: ease-in-out; }
+      100% { transform: rotate(0deg); }
     }
     @keyframes ba-iris-dilate {
-      0%, 6% { transform: scale(1); }
-      42%, 80% { transform: scale(2); }
-      96%, 100% { transform: scale(1); }
+      0% { transform: scale(1); animation-timing-function: cubic-bezier(.3, .5, .6, .9); }
+      42% { transform: scale(1.7); animation-timing-function: linear; }
+      80% { transform: scale(2.2); animation-timing-function: ease-in-out; }
+      100% { transform: scale(1); }
     }
     @keyframes ba-pupil-dilate {
-      0%, 6% { transform: scale(1); }
-      42%, 80% { transform: scale(3); }
-      96%, 100% { transform: scale(1); }
+      0% { transform: scale(1); animation-timing-function: cubic-bezier(.3, .5, .6, .9); }
+      42% { transform: scale(2.4); animation-timing-function: linear; }
+      80% { transform: scale(3.2); animation-timing-function: ease-in-out; }
+      100% { transform: scale(1); }
     }
     /* spark */
         .fallen {
@@ -47,38 +50,42 @@
     .pose-3 { animation: spark-p3 4.8s infinite; }
     .lit-1 { animation: spark-l1 4.8s ease-out infinite; }
     .lit-2 { animation: spark-l2 4.8s ease-out infinite; }
+    .arc { stroke-dasharray: 1 1; animation: spark-arc 4.8s infinite; }
+    @keyframes spark-arc {
+      0%, 4% { stroke-dashoffset: 1; opacity: 1; animation-timing-function: cubic-bezier(.4, .1, .8, .6); }
+      40%, 80% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 0; }
+    }
     @keyframes spark-fall {
-      0%, 4% { transform: rotate(-90deg); opacity: 0; }
-      6% { transform: rotate(-90deg); opacity: 1; animation-timing-function: cubic-bezier(0.33, 0, 0.67, 0.33); }
-      25% { transform: rotate(0deg); opacity: 1; animation-timing-function: ease-out; }
-      28% { transform: rotate(-5deg); opacity: 1; animation-timing-function: ease-in; }
-      31%, 80% { transform: rotate(0deg); opacity: 1; }
-      96%, 100% { transform: rotate(0deg); opacity: 0; }
+      0% { transform: rotate(-90deg); opacity: 0; animation-timing-function: linear; }
+      4% { transform: rotate(-88deg); opacity: 1; animation-timing-function: cubic-bezier(.4, .1, .8, .6); }
+      40%, 80% { transform: rotate(0deg); opacity: 1; }
+      100% { transform: rotate(0deg); opacity: 0; }
     }
     @keyframes spark-p1 {
-      0%, 6% { opacity: 0; }
-      10%, 80% { opacity: 1; }
-      96%, 100% { opacity: 0; }
+      0%, 4% { opacity: 0; }
+      14%, 80% { opacity: 1; }
+      100% { opacity: 0; }
     }
     @keyframes spark-p2 {
-      0%, 15% { opacity: 0; }
-      19%, 80% { opacity: 1; }
-      96%, 100% { opacity: 0; }
+      0%, 16% { opacity: 0; }
+      28%, 80% { opacity: 1; }
+      100% { opacity: 0; }
     }
     @keyframes spark-p3 {
-      0%, 20% { opacity: 0; }
-      24%, 80% { opacity: 1; }
-      96%, 100% { opacity: 0; }
+      0%, 28% { opacity: 0; }
+      38%, 80% { opacity: 1; }
+      100% { opacity: 0; }
     }
     @keyframes spark-l1 {
-      0%, 30% { opacity: 0.15; }
-      36%, 80% { opacity: 1; }
-      96%, 100% { opacity: 0.15; }
+      0%, 38% { opacity: 0; animation-timing-function: linear; }
+      60%, 80% { opacity: 1; }
+      100% { opacity: 0; }
     }
     @keyframes spark-l2 {
-      0%, 36% { opacity: 0.15; }
-      42%, 80% { opacity: 1; }
-      96%, 100% { opacity: 0.15; }
+      0%, 58% { opacity: 0; animation-timing-function: linear; }
+      80% { opacity: 1; }
+      100% { opacity: 0; }
     }
     /* wingovernor */
         .needle {
@@ -90,58 +97,84 @@
       animation: wg-pulse 4.8s ease-in-out infinite;
     }
     @keyframes wg-sweep {
-      0%, 6% { transform: rotate(0deg); }
-      42%, 80% { transform: rotate(315deg); }
-      96%, 100% { transform: rotate(0deg); }
+      0% { transform: rotate(0deg); animation-timing-function: cubic-bezier(.3, .5, .6, .9); }
+      42% { transform: rotate(250deg); animation-timing-function: linear; }
+      80% { transform: rotate(315deg); animation-timing-function: ease-in-out; }
+      100% { transform: rotate(0deg); }
     }
     @keyframes wg-pulse {
-      0%, 6%, 96%, 100% { transform: scale(1); opacity: 0.75; }
-      42%, 80% { transform: scale(1.25); opacity: 1; }
+      0% { transform: scale(1); animation-timing-function: cubic-bezier(.3, .5, .6, .9); }
+      42% { transform: scale(1.2); animation-timing-function: linear; }
+      80% { transform: scale(1.4); animation-timing-function: ease-in-out; }
+      100% { transform: scale(1); }
     }
     /* super-nlm */
-      .nlm path { animation: draw-1 4.8s cubic-bezier(.4, 0, .2, 1) infinite; }
+      .nlm path { animation: draw-1 4.8s linear infinite; }
       .nlm path:nth-child(2) { animation-name: draw-2; }
       .nlm path:nth-child(3) { animation-name: draw-3; }
     /* 1.04, not 1: keeps the round cap from showing as a dot before the strand starts */
     @keyframes draw-1 {
-      0%, 6% { stroke-dasharray: 1 2; stroke-dashoffset: 1.04; opacity: 1; }
-      36%, 80% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 1; }
-      96%, 100% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 0; }
+      0% { stroke-dasharray: 1 2; stroke-dashoffset: 1.04; opacity: 1; }
+      46%, 80% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 0; }
     }
     @keyframes draw-2 {
-      0%, 9% { stroke-dasharray: 1 2; stroke-dashoffset: 1.04; opacity: 1; }
-      39%, 80% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 1; }
-      96%, 100% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 0; }
+      0%, 16% { stroke-dasharray: 1 2; stroke-dashoffset: 1.04; opacity: 1; }
+      63%, 80% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 0; }
     }
     @keyframes draw-3 {
-      0%, 12% { stroke-dasharray: 1 2; stroke-dashoffset: 1.04; opacity: 1; }
-      42%, 80% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 1; }
-      96%, 100% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 0; }
+      0%, 32% { stroke-dasharray: 1 2; stroke-dashoffset: 1.04; opacity: 1; }
+      80% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dasharray: 1 2; stroke-dashoffset: 0; opacity: 0; }
     }
     /* balancing-robot */
         .roll { animation: roll 4.8s ease-in-out infinite; }
     .lean { transform-origin: 50px 72px; animation: lean 4.8s ease-in-out infinite; }
     .spin { transform-origin: 50px 72px; animation: spin 4.8s ease-in-out infinite; }
     @keyframes roll {
-      0%, 6%, 42%, 80%, 96%, 100% { transform: translateX(0px); }
-      17% { transform: translateX(9px); }
-      31% { transform: translateX(-7px); }
-      88% { transform: translateX(4px); }
+      0% { transform: translateX(0px); }
+      10% { transform: translateX(9px); }
+      22% { transform: translateX(-7px); }
+      34% { transform: translateX(5px); }
+      46% { transform: translateX(-4px); }
+      58% { transform: translateX(3px); }
+      70% { transform: translateX(-2.5px); }
+      82% { transform: translateX(2px); }
+      92% { transform: translateX(-1px); }
+      100% { transform: translateX(0px); }
     }
     @keyframes lean {
-      0%, 6%, 42%, 80%, 96%, 100% { transform: rotate(0deg); }
-      12% { transform: rotate(11deg); }
-      24% { transform: rotate(-10deg); }
-      36% { transform: rotate(5deg); }
-      84% { transform: rotate(5deg); }
-      91% { transform: rotate(-3deg); }
+      0% { transform: rotate(-1.5deg); }
+      10% { transform: rotate(11deg); }
+      22% { transform: rotate(-10deg); }
+      34% { transform: rotate(7deg); }
+      46% { transform: rotate(-5deg); }
+      58% { transform: rotate(4deg); }
+      70% { transform: rotate(-3deg); }
+      82% { transform: rotate(2.5deg); }
+      92% { transform: rotate(-2deg); }
+      100% { transform: rotate(-1.5deg); }
     }
     /* 9px of travel on a 14px wheel is 37 degrees */
     @keyframes spin {
-      0%, 6%, 42%, 80%, 96%, 100% { transform: rotate(0deg); }
-      17% { transform: rotate(37deg); }
-      31% { transform: rotate(-29deg); }
-      88% { transform: rotate(16deg); }
+      0% { transform: rotate(0deg); }
+      10% { transform: rotate(37deg); }
+      22% { transform: rotate(-29deg); }
+      34% { transform: rotate(20deg); }
+      46% { transform: rotate(-16deg); }
+      58% { transform: rotate(12deg); }
+      70% { transform: rotate(-10deg); }
+      82% { transform: rotate(8deg); }
+      92% { transform: rotate(-4deg); }
+      100% { transform: rotate(0deg); }
+    }
+    /* progress line: fills with the cycle, then clears */
+    .lap { stroke-dasharray: 1 1; stroke-dashoffset: 1; animation: lap 4.8s linear infinite; }
+    @keyframes lap {
+      0% { stroke-dashoffset: 1; }
+      80% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -1; }
     }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; }
@@ -153,6 +186,7 @@
   <view id="super-nlm" viewBox="300 0 100 100"/>
   <view id="balancing-robot" viewBox="400 0 100 100"/>
   <rect x="1.5" y="1.5" width="97" height="97" rx="22" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+  <rect class="lap" pathLength="1" x="1.5" y="1.5" width="97" height="97" rx="22" stroke="#38bdf8" stroke-width="3"/>
   <svg x="0" y="0" width="100" height="100" viewBox="0 0 100 100" fill="none">
   <g class="brand-iris-stage">
     <clipPath id="brand-iris-clip">
@@ -172,9 +206,10 @@
   </g>
   </svg>
   <rect x="101.5" y="1.5" width="97" height="97" rx="22" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+  <rect class="lap" pathLength="1" x="101.5" y="1.5" width="97" height="97" rx="22" stroke="#38bdf8" stroke-width="3"/>
   <svg x="115" y="15" width="70" height="70" viewBox="0 0 100 100" fill="none">
   <linearGradient id="gates" x2="1" y2="1"><stop offset="0.04" stop-color="#cbd5e1"/><stop offset="0.37" stop-color="#a3b3cb"/><stop offset="0.81" stop-color="#7f96b8"/></linearGradient>
-  <g stroke="url(#gates)"><path d="M4.8 17.8A67 67 0 0 1 75.3 64.9" stroke-width="6"/><path d="M4.8 3.8A81 81 0 0 1 88.7 60.8" stroke-width="6"/></g>
+  <g class="arc" stroke="url(#gates)"><path pathLength="1" d="M4.8 17.8A67 67 0 0 1 75.3 64.9" stroke-width="6"/><path pathLength="1" d="M4.8 3.8A81 81 0 0 1 88.7 60.8" stroke-width="6"/></g>
   <g class="pose-1" stroke="#cbd5e1"><path d="M11.2 59.5L11.2 45.5" stroke-width="10" stroke-linecap="round"/><circle cx="11.2" cy="32.5" r="3.25" stroke-width="6.5"/></g>
   <g class="pose-2" stroke="#a3b3cb"><path d="M23.8 62.8L30.7 50.7" stroke-width="10" stroke-linecap="round"/><circle cx="37.2" cy="39.5" r="3.25" stroke-width="6.5"/></g>
   <g class="pose-3" stroke="#7f96b8"><path d="M32.9 72.0L45.0 65.0" stroke-width="10" stroke-linecap="round"/><circle cx="56.3" cy="58.5" r="3.25" stroke-width="6.5"/></g>
@@ -183,6 +218,7 @@
   <g class="lit-2" stroke="#f05252"><path d="M91.3 71.8A81 81 0 0 1 91.3 97.2" stroke-width="6"/></g>
   </svg>
   <rect x="201.5" y="1.5" width="97" height="97" rx="22" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+  <rect class="lap" pathLength="1" x="201.5" y="1.5" width="97" height="97" rx="22" stroke="#E58F70" stroke-width="3"/>
   <svg x="200" y="0" width="100" height="100" viewBox="4 12 248 248" fill="none">
   <path d="M181.7 82.3 A76 76 0 1 0 204 136" fill="none" stroke="#E58F70" stroke-width="22" stroke-linecap="round"/>
   <line class="needle" x1="204" y1="136" x2="142" y2="136" stroke="#E8E6DC" stroke-width="10" stroke-linecap="round"/>
@@ -190,6 +226,7 @@
   <circle class="hub-core" cx="128" cy="136" r="5" fill="#E58F70"/>
   </svg>
   <rect x="301.5" y="1.5" width="97" height="97" rx="22" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+  <rect class="lap" pathLength="1" x="301.5" y="1.5" width="97" height="97" rx="22" stroke="#8ab4f8" stroke-width="3"/>
   <svg x="319" y="19" width="62" height="62" viewBox="0 0 64 64" fill="none">
   <defs>
     <linearGradient id="nlm-g" gradientUnits="userSpaceOnUse" x1="14" y1="20" x2="50" y2="44">
@@ -205,6 +242,7 @@
   <g opacity=".18" stroke="#4c8df6" stroke-width="5.6" stroke-linecap="round"><path d="M52 4H27A14 14 0 0 0 27 32H37A14 14 0 0 1 37 60H12"/><path d="M52 12H27A10 10 0 0 0 27 32H37A10 10 0 0 1 37 52H12"/><path d="M52 20H27A6 6 0 0 0 27 32H37A6 6 0 0 1 37 44H12"/></g>
   </svg>
   <rect x="401.5" y="1.5" width="97" height="97" rx="22" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+  <rect class="lap" pathLength="1" x="401.5" y="1.5" width="97" height="97" rx="22" stroke="#34d399" stroke-width="3"/>
   <svg x="400" y="0" width="100" height="100" viewBox="0 0 100 100" fill="none">
   <path d="M18 87.5H82" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
   <g class="roll">
