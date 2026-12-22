@@ -16,7 +16,9 @@ I build model-evaluation pipelines, embedded ML and AI workflow tools. Final-yea
 | **[<img src="assets/logos.svg#super-nlm" width="56" height="56" alt=""><br>super-nlm](https://github.com/Aaradhya-Dev-Tamrakar/super-nlm)** | Dashboard and MCP server for searching and querying NotebookLM across several Google accounts. | In active development. |
 | **[<img src="assets/logos.svg#balancing-robot" width="56" height="56" alt=""><br>Gesture-controlled balancing robot](https://github.com/AaradhyaDT/Gesture-Controlled-Self-Balancing-Robot)** | Two-wheeled robot steered by hand gestures through MediaPipe, with PID balance control on Arduino. | V7 is stable, with automated tests and a MATLAB simulation. |
 
-I also build private tools for coordinating AI agents and keeping their configuration in sync across IDEs.
+I also build private tools, including **Fleet-Orchestrator**, which runs coding tasks across several AI models in separate workspaces so I can review each result before it's applied.
+
+**Smaller tools:** [Markdown to PDF converter](https://github.com/Aaradhya-Dev-Tamrakar/md2pdf-desktop) · [Bambu Studio MCP server](https://github.com/Aaradhya-Dev-Tamrakar/bambu-studio-mcp) · [Fusion 360 MCP bridge](https://github.com/Aaradhya-Dev-Tamrakar/fusion360-mcp) · [competitive-programming problem analyzer](https://github.com/AaradhyaDT/Problem-Dissector)
 
 **Fellowship coursework:** [LLM input and output guardrails](https://github.com/AaradhyaDT/fuseAiF_wk18_trustworthy_ai_guardrails) · [agent evaluation with MLflow, Evidently and Airflow](https://github.com/AaradhyaDT/fuseAiF_wk17_agentic_mlops) · [RAG assistant with a verified agent loop](https://github.com/AaradhyaDT/fuseAiF_wk16_agentic_assistant)
 
