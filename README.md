@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://aaradhyadt.github.io"><img src="assets/logos.svg#adt" width="160" height="160" alt="ADT logo, links to my portfolio"></a>
+  <a href="https://aaradhyadt.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="assets/logos.svg#adt-light"><img src="assets/logos.svg#adt" width="160" height="160" alt="ADT logo, links to my portfolio"></picture></a>
 </p>
 
 # Aaradhya Dev Tamrakar
